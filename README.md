@@ -1,4 +1,5 @@
-🎓 Student Placement Performance Dashboard (Power BI)
+# 🎓 Student Placement Performance Dashboard (Power BI)
+
 📌 Project Overview
 
 The Student Placement Performance Dashboard is an interactive Power BI analytics project designed to analyze placement outcomes, skill readiness, and salary trends of students.
@@ -8,48 +9,43 @@ This project was developed as part of the Data Processing and Business Analytics
 
 🎯 Objectives
 
-Analyze student placement performance using data analytics
-
-Understand the impact of skills, academics, certifications, internships, and experience on placement
-
-Visualize placement trends across gender, backlogs, CGPA, and salary
-
-Present insights through an interactive and user-friendly Power BI dashboard
+- Analyze student placement performance using data analytics
+- Understand the impact of skills, academics, certifications, internships, and experience on placement
+- Visualize placement trends across gender, backlogs, CGPA, and salary
+- Present insights through an interactive and user-friendly Power BI dashboard
 
 🛠 Tools & Technologies
 
-Power BI Desktop – Dashboard design and visualization
-
-Power Query – Data cleaning and transformation
-
-DAX – KPI calculations and measures
-
-Excel / CSV Dataset – Source data
+- Power BI Desktop – Dashboard design and visualization
+- Power Query – Data cleaning and transformation
+- DAX – KPI calculations and measures
+- Excel / CSV Dataset – Source data
 
 📊 Dashboard Pages & Insights
+
 🔹 Page 1: Placement Overview
 
 KPI Cards:
 
-Total Students
+-Total Students
 
-Placed Students
+-Placed Students
 
-Placement Rate (%)
+-Placement Rate (%)
 
-Average Salary (LPA)
+-Average Salary (LPA)
 
-Average CGPA
+-Average CGPA
 
 Visuals:
 
-Doughnut Chart – Placed vs Not Placed distribution
+-Doughnut Chart – Placed vs Not Placed distribution
 
-Clustered Column Chart – Placement status by gender
+-Clustered Column Chart – Placement status by gender
 
-Stacked Column Chart – Impact of academic backlogs on placement
+-Stacked Column Chart – Impact of academic backlogs on placement
 
-Clustered Bar Chart – Average salary comparison by gender
+-Clustered Bar Chart – Average salary comparison by gender
 
 📌 Key Insight:
 Students with fewer backlogs and higher CGPA show better placement outcomes, while gender-based salary differences are minimal.
@@ -60,15 +56,15 @@ KPI: Selected Students
 
 Visuals:
 
-Skill comparison (Technical & Soft skills) by placement status
+-Skill comparison (Technical & Soft skills) by placement status
 
-Certifications & live project exposure analysis
+-Certifications & live project exposure analysis
 
-Internship count & work experience impact
+-Internship count & work experience impact
 
-Academic factors (attendance & backlogs)
+-Academic factors (attendance & backlogs)
 
-Skill Readiness Score (Gauge Chart)
+-Skill Readiness Score (Gauge Chart)
 
 📌 Key Insight:
 Placed students consistently show higher technical and soft skill scores, highlighting the importance of skill readiness over certifications alone.
@@ -77,36 +73,15 @@ Placed students consistently show higher technical and soft skill scores, highli
 
 Visuals:
 
-Scatter Chart – CGPA vs Average Salary by Gender
+-Scatter Chart – CGPA vs Average Salary by Gender
 
-Clustered Bar Chart – Work experience impact on salary
+-Clustered Bar Chart – Work experience impact on salary
 
-Matrix – Salary, CGPA, experience by certification count
+-Matrix – Salary, CGPA, experience by certification count
 
 📌 Key Insight:
 Higher CGPA does not always guarantee higher salary; work experience and skill balance play a significant role.
 
-📈 Key Performance Indicators (KPIs)
-
-Total Students
-
-Placed Students
-
-Placement Rate (%)
-
-Average Salary (LPA)
-
-Average CGPA
-
-Skill Readiness Score
-
-🚧 Limitations
-
-Dataset is static and not real-time
-
-Results depend on data quality and assumptions
-
-External factors like interview performance and market conditions are not included
 
 ✅ Conclusion
 
